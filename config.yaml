@@ -1,0 +1,22 @@
+# Inputs
+summary_master:
+  path: "./Artifact/Summary_Master.xlsx"
+  sheet: "Master Summary Sheet"
+citi_enteries:
+  path: "./Inputs/Citi_Oct_2025.xlsx"
+  sheet: "Bank entries"
+hdfc_enteries:
+  path: "./Inputs/HDFC Oct.xlsx"
+  sheet: "Sheet1"
+odbc:
+  path: "./Inputs/ODBC.xlsx"
+  sheet: "ODBC"
+timeline:
+  start_date: "16.10.2025"
+  end_date: "30.10.2025"
+conversion_rate:
+  usd_to_inr: 99
+
+# Outputs
+output_file:
+  path: "./Outputs/Output_file.xlsx"

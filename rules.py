@@ -1,0 +1,46 @@
+content_dict = {
+    "EEFC": "Inward Remittance: Required Cash Flow for Week",
+    "Tiger": "Intercompany",
+    "SBI ": "MF",
+    "Citi Revenue AC- 0555678037": "Client Collection",
+    "Salary Payable": "Salary",
+    "RCM": "GST RCM",
+    # "WSFX":"Travel desk payments",
+    "WSFx Global": "Travel desk payments",
+    "Thomas Cook": "Travel desk payments",
+    "Riverside": "Travel desk payments",
+    "Subasri Realty": "Electricity & Maintenance",
+    # "tiger":"Intercompany",
+    "Credit Card": "Credit card",
+    "Bank charges": "Bank charges",
+    "Professional Tax": "Professional Tax",
+    "PF": "EPFO",
+    "Advance tax": "Self Assessment Tax",
+    # "Salary Payable":"Salary",
+    "TDS on Salary": "TDS on Salary",
+    "TDS": "TDS - Other Than Salary",
+    "HDFC HP CORPORATE FUNDING VIRTUAL ACCOUNT": "NPS/Meal Voucher",
+    "Credit Ledger": "GST Refund",
+    "Asset insurance": "Asset insurance",
+    "CSR Activity": "CSR Activity",
+    # "Salary Advance":"Others",
+    "NPS": "NPS/Meal Voucher",
+    "Opening Balance": "Opening Balance",
+    # "Refund Receivable":"GST Refund",
+    "Bank Charges": "Bank Charges",
+    "WSFX Receivable": "Travel desk payments",
+    "Salary Advance": "Salary Advance",
+    "Gay Travels": "Rent - Gay Travels",
+}
+
+odbc_parent_dict = {
+    "Recruiting-Consultancy": "Recruitment",
+    # 'MSME - Recruitment':'Recruitment',
+    "Rent Suppliers": "Rent",
+    "Employee Reimburesement": "Employee reimbursement",
+    "Independent Consultant Service": "Interns",
+}
+
+odbc_primary_group_dict = {
+    "Sundry Creditors": "Vendor Payment",
+}
